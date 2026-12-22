@@ -6,6 +6,7 @@ A simple SQLite database for cricket teams, players, and matches.
 - teams (team_id, team_name, country, coach)
 - players (player_id, player_name, role, age, batting_style, team_id)
 - matches (match_id, team1_id, team2_id, match_date, venue)
+<img width="1249" height="768" alt="image" src="https://github.com/user-attachments/assets/1176f6c2-e5cc-43a3-8490-2466e0921c65" />
 
 ## Files
 - schema.sql - creates the tables
@@ -17,7 +18,10 @@ A simple SQLite database for cricket teams, players, and matches.
 2. Open New Database
 3. Paste schema.sql in Execute SQL and Run
 4. Paste seed.sql in Execute SQL and Run
-5. Paste queries.sql one query at a time and Run
+5. Paste queries.sql one query at a time and Run                                                                               <img width="1249" height="768" alt="image" src="https://github.com/user-attachments/assets/271f129a-fa2c-4171-a6e0-6ec1bf4aa7f4" />
+<img width="1249" height="768" alt="image" src="https://github.com/user-attachments/assets/f59b7d79-3c1b-45e9-b1b9-69d8a4adf196" />
 
 ## Step 5 - COUNT and MAX
 Counts matches per venue and finds the venue with the most matches using COUNT(*) and MAX
+<img width="1249" height="768" alt="image" src="https://github.com/user-attachments/assets/9f86a4a7-7b15-4c59-a396-0a2eff5ea0f6" />
+
